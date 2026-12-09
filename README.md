@@ -15,7 +15,7 @@ The first session provides an introduction to LaTeX, covering the following key 
 - LaTeX Syntax
 - Keyboard Characters in LaTeX
 
-![](https://github.com/jhonrolyol/latex_course/blob/master/lecture_1/slide_1.pdf)
+[![Lecture 1](lecture_1/slide_1.png)](lecture_1/slide_1.pdf)
 
 ## How to Contribute
 If you find errors or want to add more information, feel free
