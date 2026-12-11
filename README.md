@@ -6,7 +6,7 @@ professional formatting, and high typographical quality.
 
 ## Lecture 1
 
-The first session provides an introduction to LaTeX, covering the following key topics:
+The first session provides an introduction to LaTeX, covering the following key topics.
 
 - What Is LaTeX?
 - Why LaTeX Over Other Word Processors?
@@ -16,6 +16,19 @@ The first session provides an introduction to LaTeX, covering the following key 
 - Keyboard Characters in LaTeX
 
 [![Lecture 1](lecture_1/slide_1.png)](lecture_1/slide_1.pdf)
+
+
+## Lecture 2
+
+The second session offers a selection of fonts in LaTeX.
+
+- Text - Mode Fonts
+- Math - Mode Fonts
+- Emphasized Fonts
+- Colored Fonts
+
+[![Lecture 2](lecture_2/slide_2.png)](lecture_2/slide_2.pdf)
+
 
 ## How to Contribute
 If you find errors or want to add more information, feel free
