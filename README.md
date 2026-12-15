@@ -42,6 +42,19 @@ In the third session, we examine text formats 1 in LaTeX.
 
 [![Lecture 3](lecture_3/slide_3.png)](lecture_3/slide_3.pdf)
 
+
+## Lecture 4
+
+In the fourth session, we examine text formatting 2 in LaTeX.
+
+- Increasing Depth of Sectional Units
+- Changing Titles and Counters of Sectional Units
+- Multiple Columns
+- Mini Pages
+- Foot Notes
+
+[![Lecture 4](lecture_4/slide_4.png)](lecture_4/slide_4.pdf)
+
 ## How to Contribute
 If you find errors or want to add more information, feel free
 to contribute! You can open an issue or submit a pull request.
